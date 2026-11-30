@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Gabriel Thierry
 
-<!--
-**Thierry72/Thierry72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Leia em português](README.pt-BR.md)
 
-Here are some ideas to get you started:
+I'm a Computer Engineering student who learns by building projects. I enjoy working with data and turning numbers into something people can understand at a glance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+- **Data analysis:** Power BI, Excel, SQL and MySQL
+- **Programming languages I've studied:** Python, C#, C, C++ and Java
+- **Tools:** Git, GitHub, VS Code, Visual Studio and MySQL Workbench
+
+## Projects
+
+- **Personal Financial Control System** (Python, MySQL and Power BI): registers income and expenses, filters by month and shows everything in a dashboard.
+- **Matrix Calculator** (C#): performs addition, subtraction, multiplication, transpose, determinant and inverse of matrices.
+
+Both are pinned below.
+
+## Contact
+
+You can find me on LinkedIn (link on my profile).
